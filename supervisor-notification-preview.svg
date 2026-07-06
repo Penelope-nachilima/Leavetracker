@@ -1,0 +1,36 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" fill="#F2EFE8"/>
+  <circle cx="100" cy="70" r="190" fill="#0F766E" opacity="0.12"/>
+  <circle cx="1120" cy="70" r="170" fill="#B45309" opacity="0.10"/>
+  <rect x="70" y="50" width="1060" height="660" rx="28" fill="#FFFDF8" stroke="#D8D2C6"/>
+  <text x="105" y="105" fill="#5E6A67" font-family="Segoe UI, Arial" font-size="13" letter-spacing="3">LEAVETRACKER</text>
+  <text x="105" y="165" fill="#1F2A2A" font-family="Segoe UI, Arial" font-size="58" font-weight="800">Leave management</text>
+  <text x="105" y="205" fill="#5E6A67" font-family="Segoe UI, Arial" font-size="20">Submit requests, review balances and keep everyone informed.</text>
+
+  <rect x="760" y="82" width="300" height="250" rx="24" fill="#FFFFFF" stroke="#D8D2C6"/>
+  <text x="790" y="122" fill="#5E6A67" font-family="Segoe UI, Arial" font-size="12" letter-spacing="2">SESSION</text>
+  <text x="790" y="165" fill="#1F2A2A" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Joseph Tembo</text>
+  <text x="790" y="195" fill="#5E6A67" font-family="Segoe UI, Arial" font-size="16">Supervisor dashboard</text>
+  <text x="790" y="225" fill="#115E59" font-family="Segoe UI, Arial" font-size="17" font-weight="700">Welcome, Joseph.</text>
+
+  <rect x="790" y="248" width="240" height="50" rx="16" fill="#FFFFFF" stroke="#0F766E"/>
+  <circle cx="815" cy="273" r="15" fill="#E6F3F1"/>
+  <text x="810" y="279" fill="#115E59" font-family="Segoe UI, Arial" font-size="18" font-weight="900">!</text>
+  <text x="840" y="279" fill="#1F2A2A" font-family="Segoe UI, Arial" font-size="15" font-weight="600">Pending approvals</text>
+  <circle cx="1003" cy="273" r="16" fill="#B91C1C"/>
+  <text x="998" y="279" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="16" font-weight="800">2</text>
+
+  <rect x="105" y="370" width="950" height="270" rx="24" fill="#FFFFFF" stroke="#D8D2C6"/>
+  <text x="140" y="415" fill="#5E6A67" font-family="Segoe UI, Arial" font-size="13" letter-spacing="3">SUPERVISOR</text>
+  <text x="140" y="458" fill="#1F2A2A" font-family="Segoe UI, Arial" font-size="30" font-weight="800">Requests waiting for approval</text>
+  <rect x="140" y="500" width="390" height="90" rx="18" fill="#FAF6EF" stroke="#D8D2C6"/>
+  <text x="165" y="530" fill="#5E6A67" font-family="Segoe UI, Arial" font-size="13" letter-spacing="2">REQUEST #16</text>
+  <text x="165" y="562" fill="#1F2A2A" font-family="Segoe UI, Arial" font-size="21" font-weight="800">Penelope Nachilima</text>
+  <text x="165" y="584" fill="#5E6A67" font-family="Segoe UI, Arial" font-size="14">Annual Leave · 2026-04-23 to 2026-04-25 · 2.5 days</text>
+  <rect x="570" y="505" width="170" height="42" rx="21" fill="#15803D"/>
+  <text x="622" y="532" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="17" font-weight="700">Approve</text>
+  <rect x="570" y="558" width="170" height="42" rx="21" fill="#B91C1C"/>
+  <text x="630" y="585" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="17" font-weight="700">Reject</text>
+  <rect x="775" y="520" width="210" height="54" rx="16" fill="#FFFDF8" stroke="#D8D2C6"/>
+  <text x="800" y="554" fill="#8A8F8B" font-family="Segoe UI, Arial" font-size="17">Optional note</text>
+</svg>

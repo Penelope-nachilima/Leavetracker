@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeaveTracker Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">LeaveTracker</p>
+        <h1>Leave management</h1>
+        <p class="hero-copy">Submit requests, review balances, approve team leave, and keep everyone informed with automatic notifications.</p>
+      </div>
+      <div class="hero-panel" id="sessionCard">
+        <p class="session-label">Session</p>
+        <h2 id="sessionName">Not signed in</h2>
+        <p id="sessionRole">Sign in to continue.</p>
+        <p id="welcomeMessage" class="welcome-message hidden"></p>
+        <button id="supervisorNotificationButton" class="notification-button hidden" type="button" aria-label="Pending approvals">
+          <span class="notification-icon">!</span>
+          <span>Pending approvals</span>
+          <strong id="supervisorNotificationCount">0</strong>
+        </button>
+        <button id="logoutButton" class="ghost-button hidden" type="button">Log out</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card auth-card" id="authPanel">
+        <div class="tabs">
+          <button class="tab-button active" data-tab="loginTab" type="button">Login</button>
+          <button class="tab-button" data-tab="setupTab" type="button">First-time setup</button>
+        </div>
+
+        <div class="tab-content active" id="loginTab">
+          <h2>Sign in</h2>
+          <form id="loginForm" class="stack">
+            <label>
+              Username or Employee Code
+              <input type="text" id="loginUsername" required>
+            </label>
+            <label>
+              Password
+              <input type="password" id="loginPassword" required>
+            </label>
+            <button type="submit" class="primary-button">Sign in</button>
+          </form>
+        </div>
+
+        <div class="tab-content" id="setupTab">
+          <h2>Create your password</h2>
+          <form id="setupForm" class="stack">
+            <label>
+              Username
+              <input type="text" id="setupUsername" required>
+            </label>
+            <label>
+              Employee Code
+              <input type="text" id="setupEmployeeCode" required>
+            </label>
+            <label>
+              Password
+              <input type="password" id="setupPassword" required>
+            </label>
+            <label>
+              Confirm Password
+              <input type="password" id="setupConfirmPassword" required>
+            </label>
+            <button type="submit" class="primary-button">Save password</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="dashboard hidden" id="dashboard">
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <p class="section-label">Employee</p>
+              <h2>Your leave balance</h2>
+            </div>
+            <button id="refreshBalanceButton" type="button" class="ghost-button">Refresh</button>
+          </div>
+          <div id="balanceGrid" class="balance-grid"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <p class="section-label">Request Leave</p>
+              <h2>Submit a new request</h2>
+            </div>
+          </div>
+          <form id="requestForm" class="request-form">
+            <label>
+              Leave Type
+              <select id="leaveType" required></select>
+            </label>
+            <label>
+              Start Date
+              <input type="date" id="startDate" required>
+            </label>
+            <label>
+              End Date
+              <input type="date" id="endDate" required>
+            </label>
+            <label>
+              Requested Days
+              <input type="number" id="requestedDays" min="0.5" step="0.5" required>
+            </label>
+            <div class="balance-hint" id="selectedBalanceSummary">
+              Choose a leave type to see available balance.
+            </div>
+            <label class="full-span">
+              Reason
+              <textarea id="reason" rows="3" placeholder="Briefly explain the request"></textarea>
+            </label>
+            <button type="submit" class="primary-button">Submit request</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <p class="section-label">History</p>
+              <h2>Your requests</h2>
+            </div>
+            <button id="refreshMyRequestsButton" type="button" class="ghost-button">Refresh</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Leave Type</th>
+                  <th>Start</th>
+                  <th>End</th>
+                  <th>Days</th>
+                  <th>Status</th>
+                  <th>Reason</th>
+                </tr>
+              </thead>
+              <tbody id="myRequestsBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card hidden" id="supervisorPanel">
+          <div class="card-header">
+            <div>
+              <p class="section-label">Supervisor</p>
+              <h2>Requests waiting for approval</h2>
+            </div>
+            <button id="refreshSupervisorButton" type="button" class="ghost-button">Refresh</button>
+          </div>
+          <div class="supervisor-overview">
+            <div class="summary-grid" id="supervisorSummary"></div>
+          </div>
+          <div class="approval-list" id="supervisorPendingList"></div>
+          <div class="decision-history">
+            <div class="card-header compact-header">
+              <div>
+                <p class="section-label">Recent Decisions</p>
+                <h3>Approved and rejected requests</h3>
+              </div>
+            </div>
+            <div class="decision-list" id="supervisorHistoryList"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>

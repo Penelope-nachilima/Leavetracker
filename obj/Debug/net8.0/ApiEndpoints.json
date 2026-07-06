@@ -1,0 +1,98 @@
+[
+  {
+    "ContainingType": "LeaveTracker.Api.Controllers.LeaveController",
+    "Method": "GetBalance",
+    "RelativePath": "api/Leave/{employeeCode}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeCode",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveTracker.Api.Controllers.LeaveController",
+    "Method": "CreateRequest",
+    "RelativePath": "api/Leave/request",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "LeaveTracker.Api.Models.CreateLeaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveTracker.Api.Controllers.LeaveController",
+    "Method": "ApproveRequest",
+    "RelativePath": "api/Leave/requests/{id}/approve",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveTracker.Api.Controllers.LeaveController",
+    "Method": "RejectRequest",
+    "RelativePath": "api/Leave/requests/{id}/reject",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveTracker.Api.Controllers.LeaveController",
+    "Method": "GetRequestsByEmployee",
+    "RelativePath": "api/Leave/requests/employee/{employeeCode}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeCode",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveTracker.Api.Controllers.LeaveController",
+    "Method": "GetRequestsBySupervisor",
+    "RelativePath": "api/Leave/requests/supervisor/{supervisorEmployeeCode}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "supervisorEmployeeCode",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
